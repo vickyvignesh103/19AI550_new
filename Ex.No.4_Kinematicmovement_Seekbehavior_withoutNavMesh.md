@@ -83,6 +83,14 @@ public class fleeScript : MonoBehaviour
 ### Output:
 
 
+<img width="1920" height="1080" alt="Screenshot 2026-11-01 153635" src="https://github.com/user-attachments/assets/47c58d59-6a37-4b3b-8db1-fdc0054c574e" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-01 153639" src="https://github.com/user-attachments/assets/e8991e12-6a70-479f-beae-a90cbb8b650f" />
+
+<img width="1920" height="1080" alt="Screenshot 2026-11-01 153621" src="https://github.com/user-attachments/assets/7c924494-723a-4fb0-9c25-92c9ebc3d70f" />
+
+
+
 
 
 
