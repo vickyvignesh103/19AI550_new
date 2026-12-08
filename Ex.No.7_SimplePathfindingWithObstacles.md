@@ -80,6 +80,13 @@ float movement = Mathf.PingPong(Time.time * moveSpeed, moveDistance) - moveDista
 transform.position = startPos + new Vector3(movement, 0, 0);
 ### Output:
 
+<img width="1625" height="880" alt="Screenshot 2026-11-21 112436" src="https://github.com/user-attachments/assets/ed86c644-646e-4559-a2bc-e7820b2ecf01" />
+
+<img width="1627" height="881" alt="Screenshot 2026-11-21 112459" src="https://github.com/user-attachments/assets/a9e8aadf-a7f9-4ae6-bd64-aa34e64b1fac" />
+
+
+
+
 
 
 
