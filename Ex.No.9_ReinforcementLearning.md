@@ -158,10 +158,9 @@ behaviors:
     time_horizon: 64
     summary_freq: 10000
 ### Output:
-
-
 <img width="1287" height="1013" alt="image" src="https://github.com/user-attachments/assets/f444cce2-7871-4ba7-a5b9-bfb10f9c194c" />
 <img width="1260" height="1068" alt="image" src="https://github.com/user-attachments/assets/894ebed5-9325-40e5-91e1-f861eb513de6" />
+
 
 ### Trained model output (EX09 — RollerBall_003)
 
@@ -178,6 +177,8 @@ Training run: `RollerBall_003` / `RollerBallBehavior`, PPO, 300,000 steps with 4
 **Trained ONNX model playing in Unity** (Inference Only, episode 6, 5 successes, 0 falls):
 
 ![Trained ONNX model playing in Unity](Images/EX09_rollerball_running.png)
+
+
 
 
 
