@@ -158,25 +158,13 @@ behaviors:
     time_horizon: 64
     summary_freq: 10000
 ### Output:
-<img width="1287" height="1013" alt="image" src="https://github.com/user-attachments/assets/f444cce2-7871-4ba7-a5b9-bfb10f9c194c" />
-<img width="1260" height="1068" alt="image" src="https://github.com/user-attachments/assets/894ebed5-9325-40e5-91e1-f861eb513de6" />
 
+### Before training
+<img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/3d120f9e-c3b8-4c9e-8962-804d40b621b8" />
 
-### Trained model output (EX09 — RollerBall_003)
+### After training
+<img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/9e523f16-8704-40f9-b954-4e24f087aeb1" />
 
-Training run: `RollerBall_003` / `RollerBallBehavior`, PPO, 300,000 steps with 4 parallel environments.
-
-**Environment / Episode Length** — 89.25 → 18.11 (the agent reaches the target faster as training progresses):
-
-![RollerBall PPO training - Episode Length](Images/EX09_episode_length.png)
-
-**Environment / Cumulative Reward** — −0.39 → +1.26 (converged policy):
-
-![RollerBall PPO training - Cumulative Reward](Images/EX09_cumulative_reward.png)
-
-**Trained ONNX model playing in Unity** (Inference Only, episode 6, 5 successes, 0 falls):
-
-![Trained ONNX model playing in Unity](Images/EX09_rollerball_running.png)
 
 
 
