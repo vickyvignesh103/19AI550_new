@@ -160,10 +160,11 @@ behaviors:
 ### Output:
 
 ### Before training
-<img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/3d120f9e-c3b8-4c9e-8962-804d40b621b8" />
+<img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/19e4027b-5374-48de-a9d1-83bd6da08744" />
 
 ### After training
-<img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/9e523f16-8704-40f9-b954-4e24f087aeb1" />
+<img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/93ad28c1-77c8-49f1-9f38-96895ba819bd" />
+
 
 
 
