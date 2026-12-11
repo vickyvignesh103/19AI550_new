@@ -159,14 +159,7 @@ behaviors:
     summary_freq: 10000
 ### Output:
 
-<img width="1531" height="727" alt="Screenshot 2026-12-03 103637" src="https://github.com/user-attachments/assets/93358b4c-08ce-4a42-8f0b-677fb414db7c" />
-
-<img width="1917" height="1046" alt="Screenshot 2026-12-04 090950" src="https://github.com/user-attachments/assets/f11fc393-90c8-4b05-9894-8b6c2318d5fd" />
-
-
-<img width="603" height="398" alt="Screenshot 2026-12-04 090959" src="https://github.com/user-attachments/assets/4e9fb2f6-10fe-4e23-89a2-40745c48606b" />
-
-<img width="892" height="630" alt="Screenshot 2026-12-04 082206" src="https://github.com/user-attachments/assets/1a637cbb-50f3-409b-a452-225f6f348a97" />
+<img width="1258" height="595" alt="image" src="https://github.com/user-attachments/assets/9b2d8e62-b135-4c00-a0f2-9cca6cb68193" />
 
 
 
