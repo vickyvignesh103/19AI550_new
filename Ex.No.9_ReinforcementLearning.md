@@ -158,14 +158,10 @@ behaviors:
     time_horizon: 64
     summary_freq: 10000
 ### Output:
-<img width="1531" height="727" alt="image" src="https://github.com/user-attachments/assets/b75fe08e-3762-4ebc-9129-d5da2d321987" />
-
-<img width="1917" height="1046" alt="image" src="https://github.com/user-attachments/assets/ad1b54c2-1b3a-4f15-bcde-2affe0fd4c0a" />
-
-<img width="603" height="398" alt="image" src="https://github.com/user-attachments/assets/8bfa68b9-5eab-4d63-91cc-5b3130968515" />
-
-
-<img width="892" height="630" alt="image" src="https://github.com/user-attachments/assets/f6023ed8-1015-4ac0-98f7-842e3a7804d6" />
+<img width="1255" height="587" alt="image" src="https://github.com/user-attachments/assets/986a3acf-f15b-43ee-9c9f-ebd5e6e11b90" />
+<img width="1257" height="682" alt="image" src="https://github.com/user-attachments/assets/1ac0b468-472f-418d-bdad-accc542206fb" />
+<img width="753" height="492" alt="image" src="https://github.com/user-attachments/assets/00ae7f17-c786-4f4e-8bad-131f5c5c6f28" />
+<img width="1106" height="777" alt="image" src="https://github.com/user-attachments/assets/2f9d25a4-d4a5-4d04-adcc-a58cbf7cac6a" />
 
 
 ### Result:
