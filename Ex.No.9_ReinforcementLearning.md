@@ -161,6 +161,8 @@ behaviors:
 
 ### Before training
 <img width="519" height="320" alt="image" src="https://github.com/user-attachments/assets/19e4027b-5374-48de-a9d1-83bd6da08744" />
+<img width="421" height="292" alt="596634365-9e523f16-8704-40f9-b954-4e24f087aeb1" src="https://github.com/user-attachments/assets/86dcf2b9-1273-4b3f-91e3-1ff63e12d218" />
+
 
 ### After training
 <img width="421" height="292" alt="image" src="https://github.com/user-attachments/assets/93ad28c1-77c8-49f1-9f38-96895ba819bd" />
