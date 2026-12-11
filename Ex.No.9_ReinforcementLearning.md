@@ -160,6 +160,7 @@ behaviors:
 ### Output:
 <img width="1257" height="595" alt="image" src="https://github.com/user-attachments/assets/02ff4049-ca31-4810-9fe6-7895ac044b3b" />
 
+<img width="1531" height="727" alt="Screenshot 2026-12-03 103637" src="https://github.com/user-attachments/assets/93358b4c-08ce-4a42-8f0b-677fb414db7c" />
 
 
 
