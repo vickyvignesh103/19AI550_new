@@ -158,12 +158,14 @@ behaviors:
     time_horizon: 64
     summary_freq: 10000
 ### Output:
-<img width="1531" height="727" alt="Screenshot 2026-12-03 103637" src="https://github.com/user-attachments/assets/93358b4c-08ce-4a42-8f0b-677fb414db7c" /> 
+<img width="1531" height="727" alt="image" src="https://github.com/user-attachments/assets/b75fe08e-3762-4ebc-9129-d5da2d321987" />
+
+<img width="1917" height="1046" alt="image" src="https://github.com/user-attachments/assets/ad1b54c2-1b3a-4f15-bcde-2affe0fd4c0a" />
+
+<img width="603" height="398" alt="image" src="https://github.com/user-attachments/assets/8bfa68b9-5eab-4d63-91cc-5b3130968515" />
 
 
-
-
-
+<img width="892" height="630" alt="image" src="https://github.com/user-attachments/assets/f6023ed8-1015-4ac0-98f7-842e3a7804d6" />
 
 
 ### Result:
