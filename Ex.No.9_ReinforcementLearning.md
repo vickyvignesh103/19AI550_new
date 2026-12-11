@@ -158,10 +158,16 @@ behaviors:
     time_horizon: 64
     summary_freq: 10000
 ### Output:
-<img width="1255" height="587" alt="image" src="https://github.com/user-attachments/assets/986a3acf-f15b-43ee-9c9f-ebd5e6e11b90" />
-<img width="1257" height="682" alt="image" src="https://github.com/user-attachments/assets/1ac0b468-472f-418d-bdad-accc542206fb" />
-<img width="753" height="492" alt="image" src="https://github.com/user-attachments/assets/00ae7f17-c786-4f4e-8bad-131f5c5c6f28" />
-<img width="1106" height="777" alt="image" src="https://github.com/user-attachments/assets/2f9d25a4-d4a5-4d04-adcc-a58cbf7cac6a" />
+
+<img width="1531" height="727" alt="Screenshot 2026-12-03 103637" src="https://github.com/user-attachments/assets/93358b4c-08ce-4a42-8f0b-677fb414db7c" />
+
+<img width="1917" height="1046" alt="Screenshot 2026-12-04 090950" src="https://github.com/user-attachments/assets/f11fc393-90c8-4b05-9894-8b6c2318d5fd" />
+
+
+<img width="603" height="398" alt="Screenshot 2026-12-04 090959" src="https://github.com/user-attachments/assets/4e9fb2f6-10fe-4e23-89a2-40745c48606b" />
+
+<img width="892" height="630" alt="Screenshot 2026-12-04 082206" src="https://github.com/user-attachments/assets/1a637cbb-50f3-409b-a452-225f6f348a97" />
+
 
 
 ### Result:
